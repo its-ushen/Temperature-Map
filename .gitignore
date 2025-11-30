@@ -1,0 +1,29 @@
+# Build artifacts
+build/
+ARM/
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+*.map
+*.lst
+
+# IDE specific files
+.vscode/
+.settings/
+.cproject
+.project
+*.launch
+
+# Logs and temp files
+*.log
+nul
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Compiled libraries (already in SDK)
+*.a
+*.so
